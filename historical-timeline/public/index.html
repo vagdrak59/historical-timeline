@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Historical Timeline</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Ιστορικά Γεγονότα</h1>
+  <div id="form-container">
+    <h2>Προσθήκη Γεγονότος</h2>
+    <form id="eventForm" enctype="multipart/form-data">
+      <input type="password" name="password" placeholder="Password" required><br>
+      <input type="date" name="date" required><br>
+      <input type="text" name="title" placeholder="Τίτλος" required><br>
+      <input type="text" name="place" placeholder="Τόπος" required><br>
+      <textarea name="description" placeholder="Περιγραφή"></textarea><br>
+      <input type="file" name="file"><br>
+      <button type="submit">Προσθήκη</button>
+    </form>
+  </div>
+
+  <h2>Λίστα Γεγονότων</h2>
+  <div id="events"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
